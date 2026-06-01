@@ -1,0 +1,690 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		90CB4F262F60364600F8DEFA /* TripPlanerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90CB4F252F60364600F8DEFA /* TripPlanerApp.swift */; };
+		90CB4F282F60364600F8DEFA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90CB4F272F60364600F8DEFA /* ContentView.swift */; };
+		90CB4F2A2F60364800F8DEFA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 90CB4F292F60364800F8DEFA /* Assets.xcassets */; };
+		90CB4F2D2F60364800F8DEFA /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 90CB4F2C2F60364800F8DEFA /* Preview Assets.xcassets */; };
+		90CB4F372F60364800F8DEFA /* TripPlanerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90CB4F362F60364800F8DEFA /* TripPlanerTests.swift */; };
+		90CB4F412F60364800F8DEFA /* TripPlanerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90CB4F402F60364800F8DEFA /* TripPlanerUITests.swift */; };
+		90CB4F432F60364800F8DEFA /* TripPlanerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90CB4F422F60364800F8DEFA /* TripPlanerUITestsLaunchTests.swift */; };
+		90CE71E02F9901D200414E27 /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 90CE71DF2F9901D200414E27 /* Auth */; };
+		90CE71E22F9901D200414E27 /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 90CE71E12F9901D200414E27 /* PostgREST */; };
+		90CE71E42F99063900414E27 /* SupabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90CE71E32F99063900414E27 /* SupabaseManager.swift */; };
+		90CE71E62F9907CD00414E27 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90CE71E52F9907CD00414E27 /* AuthView.swift */; };
+		90CE71E92F99085400414E27 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 90CE71E82F99085400414E27 /* Supabase */; };
+		AA110002000000000000AAAA /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA110001000000000000AAAA /* Message.swift */; };
+		AA110004000000000000AAAA /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA110003000000000000AAAA /* AppState.swift */; };
+		AA110006000000000000AAAA /* ClaudeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA110005000000000000AAAA /* ClaudeService.swift */; };
+		AA110008000000000000AAAA /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA110007000000000000AAAA /* ChatViewModel.swift */; };
+		AA11000A000000000000AAAA /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA110009000000000000AAAA /* ChatView.swift */; };
+		AA11000C000000000000AAAA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11000B000000000000AAAA /* SettingsView.swift */; };
+		BB110002000000000000BBBB /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB110001000000000000BBBB /* AppColors.swift */; };
+		BB110004000000000000BBBB /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB110003000000000000BBBB /* Models.swift */; };
+		BB110006000000000000BBBB /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB110005000000000000BBBB /* ProfileView.swift */; };
+		BB110008000000000000BBBB /* ExploreMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB110007000000000000BBBB /* ExploreMapView.swift */; };
+		CC110002000000000000CCCC /* DiscoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC110001000000000000CCCC /* DiscoverView.swift */; };
+		CC110004000000000000CCCC /* discover_data.json in Resources */ = {isa = PBXBuildFile; fileRef = CC110003000000000000CCCC /* discover_data.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		90CB4F332F60364800F8DEFA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 90CB4F1A2F60364600F8DEFA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 90CB4F212F60364600F8DEFA;
+			remoteInfo = TripPlaner;
+		};
+		90CB4F3D2F60364800F8DEFA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 90CB4F1A2F60364600F8DEFA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 90CB4F212F60364600F8DEFA;
+			remoteInfo = TripPlaner;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		90CB4F222F60364600F8DEFA /* TripPlaner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TripPlaner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		90CB4F252F60364600F8DEFA /* TripPlanerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripPlanerApp.swift; sourceTree = "<group>"; };
+		90CB4F272F60364600F8DEFA /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		90CB4F292F60364800F8DEFA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		90CB4F2C2F60364800F8DEFA /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		90CB4F322F60364800F8DEFA /* TripPlanerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TripPlanerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		90CB4F362F60364800F8DEFA /* TripPlanerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripPlanerTests.swift; sourceTree = "<group>"; };
+		90CB4F3C2F60364800F8DEFA /* TripPlanerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TripPlanerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		90CB4F402F60364800F8DEFA /* TripPlanerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripPlanerUITests.swift; sourceTree = "<group>"; };
+		90CB4F422F60364800F8DEFA /* TripPlanerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripPlanerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		90CB4F4F2F62EABD00F8DEFA /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		90CE71E32F99063900414E27 /* SupabaseManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SupabaseManager.swift; sourceTree = "<group>"; };
+		90CE71E52F9907CD00414E27 /* AuthView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		AA110001000000000000AAAA /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		AA110003000000000000AAAA /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		AA110005000000000000AAAA /* ClaudeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeService.swift; sourceTree = "<group>"; };
+		AA110007000000000000AAAA /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		AA110009000000000000AAAA /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		AA11000B000000000000AAAA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BB110001000000000000BBBB /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		BB110003000000000000BBBB /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		BB110005000000000000BBBB /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		BB110007000000000000BBBB /* ExploreMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreMapView.swift; sourceTree = "<group>"; };
+		CC110001000000000000CCCC /* DiscoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverView.swift; sourceTree = "<group>"; };
+		CC110003000000000000CCCC /* discover_data.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = discover_data.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		90CB4F1F2F60364600F8DEFA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90CE71E22F9901D200414E27 /* PostgREST in Frameworks */,
+				90CE71E02F9901D200414E27 /* Auth in Frameworks */,
+				90CE71E92F99085400414E27 /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		90CB4F2F2F60364800F8DEFA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		90CB4F392F60364800F8DEFA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		90CB4F192F60364600F8DEFA = {
+			isa = PBXGroup;
+			children = (
+				90CB4F242F60364600F8DEFA /* TripPlaner */,
+				90CB4F352F60364800F8DEFA /* TripPlanerTests */,
+				90CB4F3F2F60364800F8DEFA /* TripPlanerUITests */,
+				90CB4F232F60364600F8DEFA /* Products */,
+				90CE71E72F99085400414E27 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		90CB4F232F60364600F8DEFA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				90CB4F222F60364600F8DEFA /* TripPlaner.app */,
+				90CB4F322F60364800F8DEFA /* TripPlanerTests.xctest */,
+				90CB4F3C2F60364800F8DEFA /* TripPlanerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		90CB4F242F60364600F8DEFA /* TripPlaner */ = {
+			isa = PBXGroup;
+			children = (
+				90CE71E52F9907CD00414E27 /* AuthView.swift */,
+				90CE71E32F99063900414E27 /* SupabaseManager.swift */,
+				90CB4F4F2F62EABD00F8DEFA /* Info.plist */,
+				90CB4F252F60364600F8DEFA /* TripPlanerApp.swift */,
+				90CB4F272F60364600F8DEFA /* ContentView.swift */,
+				AA110001000000000000AAAA /* Message.swift */,
+				AA110003000000000000AAAA /* AppState.swift */,
+				AA110005000000000000AAAA /* ClaudeService.swift */,
+				AA110007000000000000AAAA /* ChatViewModel.swift */,
+				AA110009000000000000AAAA /* ChatView.swift */,
+				AA11000B000000000000AAAA /* SettingsView.swift */,
+				BB110001000000000000BBBB /* AppColors.swift */,
+				BB110003000000000000BBBB /* Models.swift */,
+				BB110005000000000000BBBB /* ProfileView.swift */,
+				BB110007000000000000BBBB /* ExploreMapView.swift */,
+				CC110001000000000000CCCC /* DiscoverView.swift */,
+				CC110003000000000000CCCC /* discover_data.json */,
+				90CB4F292F60364800F8DEFA /* Assets.xcassets */,
+				90CB4F2B2F60364800F8DEFA /* Preview Content */,
+			);
+			path = TripPlaner;
+			sourceTree = "<group>";
+		};
+		90CB4F2B2F60364800F8DEFA /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				90CB4F2C2F60364800F8DEFA /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		90CB4F352F60364800F8DEFA /* TripPlanerTests */ = {
+			isa = PBXGroup;
+			children = (
+				90CB4F362F60364800F8DEFA /* TripPlanerTests.swift */,
+			);
+			path = TripPlanerTests;
+			sourceTree = "<group>";
+		};
+		90CB4F3F2F60364800F8DEFA /* TripPlanerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				90CB4F402F60364800F8DEFA /* TripPlanerUITests.swift */,
+				90CB4F422F60364800F8DEFA /* TripPlanerUITestsLaunchTests.swift */,
+			);
+			path = TripPlanerUITests;
+			sourceTree = "<group>";
+		};
+		90CE71E72F99085400414E27 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		90CB4F212F60364600F8DEFA /* TripPlaner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 90CB4F462F60364800F8DEFA /* Build configuration list for PBXNativeTarget "TripPlaner" */;
+			buildPhases = (
+				90CB4F1E2F60364600F8DEFA /* Sources */,
+				90CB4F1F2F60364600F8DEFA /* Frameworks */,
+				90CB4F202F60364600F8DEFA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TripPlaner;
+			packageProductDependencies = (
+				90CE71DF2F9901D200414E27 /* Auth */,
+				90CE71E12F9901D200414E27 /* PostgREST */,
+				90CE71E82F99085400414E27 /* Supabase */,
+			);
+			productName = TripPlaner;
+			productReference = 90CB4F222F60364600F8DEFA /* TripPlaner.app */;
+			productType = "com.apple.product-type.application";
+		};
+		90CB4F312F60364800F8DEFA /* TripPlanerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 90CB4F492F60364800F8DEFA /* Build configuration list for PBXNativeTarget "TripPlanerTests" */;
+			buildPhases = (
+				90CB4F2E2F60364800F8DEFA /* Sources */,
+				90CB4F2F2F60364800F8DEFA /* Frameworks */,
+				90CB4F302F60364800F8DEFA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				90CB4F342F60364800F8DEFA /* PBXTargetDependency */,
+			);
+			name = TripPlanerTests;
+			productName = TripPlanerTests;
+			productReference = 90CB4F322F60364800F8DEFA /* TripPlanerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		90CB4F3B2F60364800F8DEFA /* TripPlanerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 90CB4F4C2F60364800F8DEFA /* Build configuration list for PBXNativeTarget "TripPlanerUITests" */;
+			buildPhases = (
+				90CB4F382F60364800F8DEFA /* Sources */,
+				90CB4F392F60364800F8DEFA /* Frameworks */,
+				90CB4F3A2F60364800F8DEFA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				90CB4F3E2F60364800F8DEFA /* PBXTargetDependency */,
+			);
+			name = TripPlanerUITests;
+			productName = TripPlanerUITests;
+			productReference = 90CB4F3C2F60364800F8DEFA /* TripPlanerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		90CB4F1A2F60364600F8DEFA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					90CB4F212F60364600F8DEFA = {
+						CreatedOnToolsVersion = 15.3;
+					};
+					90CB4F312F60364800F8DEFA = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = 90CB4F212F60364600F8DEFA;
+					};
+					90CB4F3B2F60364800F8DEFA = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = 90CB4F212F60364600F8DEFA;
+					};
+				};
+			};
+			buildConfigurationList = 90CB4F1D2F60364600F8DEFA /* Build configuration list for PBXProject "TripPlaner" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 90CB4F192F60364600F8DEFA;
+			packageReferences = (
+				90CE71DE2F9901D200414E27 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			productRefGroup = 90CB4F232F60364600F8DEFA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				90CB4F212F60364600F8DEFA /* TripPlaner */,
+				90CB4F312F60364800F8DEFA /* TripPlanerTests */,
+				90CB4F3B2F60364800F8DEFA /* TripPlanerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		90CB4F202F60364600F8DEFA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90CB4F2D2F60364800F8DEFA /* Preview Assets.xcassets in Resources */,
+				90CB4F2A2F60364800F8DEFA /* Assets.xcassets in Resources */,
+				CC110004000000000000CCCC /* discover_data.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		90CB4F302F60364800F8DEFA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		90CB4F3A2F60364800F8DEFA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		90CB4F1E2F60364600F8DEFA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90CB4F282F60364600F8DEFA /* ContentView.swift in Sources */,
+				90CB4F262F60364600F8DEFA /* TripPlanerApp.swift in Sources */,
+				AA110002000000000000AAAA /* Message.swift in Sources */,
+				AA110004000000000000AAAA /* AppState.swift in Sources */,
+				AA110006000000000000AAAA /* ClaudeService.swift in Sources */,
+				AA110008000000000000AAAA /* ChatViewModel.swift in Sources */,
+				AA11000A000000000000AAAA /* ChatView.swift in Sources */,
+				AA11000C000000000000AAAA /* SettingsView.swift in Sources */,
+				BB110002000000000000BBBB /* AppColors.swift in Sources */,
+				BB110004000000000000BBBB /* Models.swift in Sources */,
+				BB110006000000000000BBBB /* ProfileView.swift in Sources */,
+				90CE71E62F9907CD00414E27 /* AuthView.swift in Sources */,
+				BB110008000000000000BBBB /* ExploreMapView.swift in Sources */,
+				CC110002000000000000CCCC /* DiscoverView.swift in Sources */,
+				90CE71E42F99063900414E27 /* SupabaseManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		90CB4F2E2F60364800F8DEFA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90CB4F372F60364800F8DEFA /* TripPlanerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		90CB4F382F60364800F8DEFA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90CB4F412F60364800F8DEFA /* TripPlanerUITests.swift in Sources */,
+				90CB4F432F60364800F8DEFA /* TripPlanerUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		90CB4F342F60364800F8DEFA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 90CB4F212F60364600F8DEFA /* TripPlaner */;
+			targetProxy = 90CB4F332F60364800F8DEFA /* PBXContainerItemProxy */;
+		};
+		90CB4F3E2F60364800F8DEFA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 90CB4F212F60364600F8DEFA /* TripPlaner */;
+			targetProxy = 90CB4F3D2F60364800F8DEFA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		90CB4F442F60364800F8DEFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		90CB4F452F60364800F8DEFA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		90CB4F472F60364800F8DEFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TripPlaner/Preview Content\"";
+				DEVELOPMENT_TEAM = P65L666J67;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TripPlaner/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = univer.com.TripPlaner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		90CB4F482F60364800F8DEFA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TripPlaner/Preview Content\"";
+				DEVELOPMENT_TEAM = P65L666J67;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TripPlaner/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = univer.com.TripPlaner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		90CB4F4A2F60364800F8DEFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = univer.com.TripPlanerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TripPlaner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TripPlaner";
+			};
+			name = Debug;
+		};
+		90CB4F4B2F60364800F8DEFA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = univer.com.TripPlanerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TripPlaner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TripPlaner";
+			};
+			name = Release;
+		};
+		90CB4F4D2F60364800F8DEFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = univer.com.TripPlanerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TripPlaner;
+			};
+			name = Debug;
+		};
+		90CB4F4E2F60364800F8DEFA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = univer.com.TripPlanerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TripPlaner;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		90CB4F1D2F60364600F8DEFA /* Build configuration list for PBXProject "TripPlaner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				90CB4F442F60364800F8DEFA /* Debug */,
+				90CB4F452F60364800F8DEFA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		90CB4F462F60364800F8DEFA /* Build configuration list for PBXNativeTarget "TripPlaner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				90CB4F472F60364800F8DEFA /* Debug */,
+				90CB4F482F60364800F8DEFA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		90CB4F492F60364800F8DEFA /* Build configuration list for PBXNativeTarget "TripPlanerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				90CB4F4A2F60364800F8DEFA /* Debug */,
+				90CB4F4B2F60364800F8DEFA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		90CB4F4C2F60364800F8DEFA /* Build configuration list for PBXNativeTarget "TripPlanerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				90CB4F4D2F60364800F8DEFA /* Debug */,
+				90CB4F4E2F60364800F8DEFA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		90CE71DE2F9901D200414E27 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		90CE71DF2F9901D200414E27 /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 90CE71DE2F9901D200414E27 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		90CE71E12F9901D200414E27 /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 90CE71DE2F9901D200414E27 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		90CE71E82F99085400414E27 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 90CE71DE2F9901D200414E27 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 90CB4F1A2F60364600F8DEFA /* Project object */;
+}
